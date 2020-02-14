@@ -6,6 +6,8 @@
 
 **Tidspunkt**: 14:15-15:00
 
+**Referant**: Nicklas
+
 **Forberedelse**:
 
 * Opgave 1 og 2 i Takeoff: Gruppekontrakt, vejlederkontrakt og projektforslag (se under assignments) 
@@ -37,6 +39,8 @@
 **Sted**: Ø28-508b-2
 
 **Tidspunkt**: 10:00-14:00
+
+**Referant**: Kasper
 
 **Forberedelse**:
 
