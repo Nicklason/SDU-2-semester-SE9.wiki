@@ -6,6 +6,8 @@
 
 **Tidspunkt**: 14:15-15:00
 
+**Ordstyrer**: Kasper
+
 **Referant**: Nicklas
 
 **Forberedelse**:
