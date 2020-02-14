@@ -1,0 +1,56 @@
+# Uge 7
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Ø20-603c-2
+
+**Tidspunkt**: 14:15-15:00
+
+**Forberedelse**:
+
+* Opgave 1 og 2 i Takeoff: Gruppekontrakt, vejlederkontrakt og projektforslag (se under assignments) 
+(det er nødvendigt, at I mødes inden mødet for at lave opgave 2)
+* Læs igen projekthåndbog, projektbeskrivelse og projektrammeplan, så I har det present på mødet (se under course information)
+
+**Dagsorden**:
+
+* Gensidig præsentation af vejleder og gruppe
+* Drøftelse af projektet og projektforløbet
+* Fremlæg
+  * Projektetablering og udarbejdelse af projektforslag, herunder samarbejdsaftale og vejlederaftale
+  * Belbin gruppeprofil
+* Gruppelogbog
+  * Hvordan bruger gruppen Github?
+  * Hvordan bruger gruppen Github til skrivning af gruppelogbog, herunder referater
+* Vejledningsmøder
+  * Hvordnår er fristen for at I udsender mødeindkaldelse med dagsorden til vejleder? Gør IO det med link til Github? Er der faste punkter på dagsordenen? Hvem skal være ordstyrer? referent? Hvornår skal referatet være færdigt?
+* Næste møde
+  * Forberedelse
+  * Punkter der er kendt allerede
+
+**Tilstede**: Alle
+
+**Referat**: Vi har snakket med vejlederen om projektet, gruppekontrakt, vejlederkontrakt, og forventningerne. Gruppekontrakt, vejlederkontrakt og projektforslag skal færdiggøres og sendes til vejlederen i denne uge så den kan godkendes.
+
+## Torsdag - Projektarbejde
+
+**Sted**: Ø28-508b-2
+
+**Tidspunkt**: 10:00-14:00
+
+**Forberedelse**:
+
+* Læs casen igennem og find ud af eventuelle emner som vi skal arbejde med.
+
+**Referat**:
+
+* Lavet tabel over belbin teamroller og fundet team roller
+* Lavet projektforslage:
+  * Vi laver et management system. Vi skal lave et system hvor man kan læse, tilføje, redigere, og slette producenter for programmer, deres programmer, og hvem der er involveret i programmerne.
+  * Eksporter data (f.eks. XML, CSV eller JSON formateret)
+  * Access control (system administrator, producenter skal kunne ændre i egne programmer)
+* Forslag til problemformulering:
+  * Hvordan kan vi et krediteringssystem med hjælp af en CRUD som skal erstatte kredits som er vist efter programmerne, og samtidigt vise alle kredits?
+  * Hvordan kan TV2 sørge for at alle credit kan blivet set uden for visningtiden og derved spare 30 sekunder af sendetiden, og derved sørge for at alles arbejde kan blive repræsenteret og i sidste ende spare TV2 penge?
+  * Hvordan kan TV2 øge deres reklameindtægt ved udvikling af et nyt krediteringssystem, der reducerer mængden af tid brugt på kreditering med 30 sekunder teknisk set?
+  * Hvilke ændringer til TV2’s nuværende krediteringssystem, gør det muligt at repræsentere alle medvirkende i en specifik udsendelse samt give producenten adgang til at ændre i krediteringen?
