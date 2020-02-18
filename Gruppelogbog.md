@@ -60,3 +60,8 @@
   * Hvordan kan TV2 sørge for at alle credit kan blivet set uden for visningtiden og derved spare 30 sekunder af sendetiden, og derved sørge for at alles arbejde kan blive repræsenteret og i sidste ende spare TV2 penge?
   * Hvordan kan TV2 øge deres reklameindtægt ved udvikling af et nyt krediteringssystem, der reducerer mængden af tid brugt på kreditering med 30 sekunder teknisk set?
   * Hvilke ændringer til TV2’s nuværende krediteringssystem, gør det muligt at repræsentere alle medvirkende i en specifik udsendelse samt give producenten adgang til at ændre i krediteringen?
+
+
+#Uge 8
+
+## Tirsdag Vejledermøde
