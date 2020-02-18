@@ -84,3 +84,4 @@
 * Snakke om gruppekontrakt og vejlederkontrakt og om der eventuelt skal være nogle ændringer
 * Snakke om inceptionsdokument
   * Vores forslag til problemformulering
+  * Projektafgrænsning
