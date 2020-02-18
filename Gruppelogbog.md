@@ -62,6 +62,18 @@
   * Hvilke ændringer til TV2’s nuværende krediteringssystem, gør det muligt at repræsentere alle medvirkende i en specifik udsendelse samt give producenten adgang til at ændre i krediteringen?
 
 
-#Uge 8
+# Uge 8
 
 ## Tirsdag Vejledermøde
+
+**Sted**: Ø20-603c-2
+
+**Tidspunkt**: 10:00-15:00
+
+**Ordstyrer**: Nicklas
+
+**Referant**: Sebastian
+
+**Forberedelse**:
+
+* 
