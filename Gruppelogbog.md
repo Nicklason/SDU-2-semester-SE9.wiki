@@ -88,3 +88,4 @@
   * Krav
 
 **Referat**:
+ * Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven
