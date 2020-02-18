@@ -85,5 +85,6 @@
 * Snakke om inceptionsdokument
   * Vores forslag til problemformulering
   * Projektafgrænsning
+  * Krav
 
 **Referat**:
