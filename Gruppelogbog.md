@@ -64,7 +64,7 @@
 
 # Uge 8
 
-## Tirsdag Vejledermøde
+## Tirsdag - Vejledermøde
 
 **Sted**: Ø20-603c-2
 
