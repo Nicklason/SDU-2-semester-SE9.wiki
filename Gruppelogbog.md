@@ -76,4 +76,6 @@
 
 **Forberedelse**:
 
-* 
+* Sende udkast til problemformulering til vejleder 
+* Færdiggøre Vejlederkontrakt og Gruppe kontrakt
+
