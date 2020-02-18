@@ -68,7 +68,7 @@
 
 **Sted**: Ø20-603c-2
 
-**Tidspunkt**: 10:00-15:00
+**Tidspunkt**: mødt 10:00-15:00 (vejledermøde 14:15-15:00)
 
 **Ordstyrer**: Nicklas
 
