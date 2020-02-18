@@ -79,3 +79,9 @@
 * Sende udkast til problemformulering til vejleder 
 * Færdiggøre Vejlederkontrakt og Gruppe kontrakt
 
+**Dagsorden**:
+
+* Gennemgå hvad vi har lavet siden sidst
+* Snakke om gruppekontrakt og vejlederkontrakt og om der eventuelt skal være nogle ændringer
+* Snakke om inceptionsdokument
+  * Vores forslag til problemformulering
