@@ -88,4 +88,4 @@
   * Krav
 
 **Referat**:
- * Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven
+ Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven. Samt opbygning af diagrammer til at kunne påbegynde kravspecifikationer. 
