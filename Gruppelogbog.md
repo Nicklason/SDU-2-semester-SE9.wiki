@@ -88,4 +88,4 @@
   * Krav
 
 **Referat**:
- Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven. Samt opbygning af diagrammer til at kunne påbegynde kravspecifikationer. 
+ Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven. Samt opbygning af diagrammer til at kunne påbegynde kravspecifikationer. Samtale omkring projektforslag, mangler og tidsplans opbygning. Dertil kommer samtale vedrørende problemformulering og at det er vigtigt vi sætter egne ord på og opstiller problemstilling med det samlede problem opstillet i casen og bruger et problem ud fra dette og en løsning. 
