@@ -89,3 +89,21 @@
 
 **Referat**:
  Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven. Samt opbygning af diagrammer til at kunne påbegynde kravspecifikationer. Samtale omkring projektforslag, mangler og tidsplans opbygning. Dertil kommer samtale vedrørende problemformulering og at det er vigtigt vi sætter egne ord på og opstiller problemstilling med det samlede problem opstillet i casen og bruger et problem ud fra dette og en løsning. Gennemgang af inceptionfasen. 
+
+# Uge 8
+
+## Fredag - Arbejdsmøde
+
+**Sted**: Ø27-507-2a
+
+**Tidspunkt**: mødt 12:30-15:00 
+
+**Referant**: Kasper
+
+**Fraværende**: Benjamin
+
+**Forberedelse**: Interview med Morten fra TV2
+
+**Referat**:
+Rettet noter igennem fra interviewet, så det står mere struktureret.
+Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsanalyse senere
