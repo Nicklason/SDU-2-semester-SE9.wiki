@@ -101,6 +101,7 @@
 **Referant**: Kasper
 
 **Fraværende**: Benjamin
+**Fraværende fra interviewe**: Benjamin, Sebastian, Magnus, Mathias
 
 **Forberedelse**: Interview med Morten fra TV2
 
