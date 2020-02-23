@@ -109,3 +109,30 @@
 **Referat**:
 Rettet noter igennem fra interviewet, så det står mere struktureret.
 Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsanalyse senere
+
+# Uge 9
+
+## 25- Vejledermøde
+
+**Sted**: Ø20-603c-2
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**: ...
+
+**Referant**: ...
+
+**Dagsorden**:
+
+* Snakke om hvad vi har lavet siden sidst
+  * Møde med TV2 i OL
+  * Problemtræ
+  * Inceptionsdokument
+
+**Tilstede**: ...
+
+**Referat**: ...
+
+**Læs**:
+
+* [Inceptionsdokumentet](https://docs.google.com/document/d/1A7H1VMMJSNTTaluXa2OFavxlZd0U4-aKeSejxp0_9XI/edit?usp=sharing)
