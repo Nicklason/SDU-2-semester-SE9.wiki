@@ -112,7 +112,7 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
 
 # Uge 9
 
-## 25- Vejledermøde
+## Tirsdag - Vejledermøde
 
 **Sted**: Ø20-603c-2
 
