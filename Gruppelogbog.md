@@ -126,6 +126,7 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
 
 * Snakke om hvad vi har lavet siden sidst
   * Møde med TV2 i OL
+  * Spørgsmål til virksomhedsmøde
   * Problemtræ
   * Inceptionsdokument
 
@@ -136,3 +137,4 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
 **Læs**:
 
 * [Inceptionsdokumentet](https://docs.google.com/document/d/1A7H1VMMJSNTTaluXa2OFavxlZd0U4-aKeSejxp0_9XI/edit?usp=sharing)
+* [Spørgsmål til virksomhedsmøde](https://docs.google.com/document/d/1uUtQfmbveT1tVkEv3xJpK1vwMl5MOhzrkHtZ6Q0fgGU/edit?usp=sharing)
