@@ -148,7 +148,7 @@ o	Hjælper os med at få udarbejdet vores inceptionsdokument
 -	Ved første møde stilles der overordnede spørgsmål, hvor der stilles specifikke spørgsmål ude fra vores egne krav.
 
 Problemtræ
--	Godkendt 
+-	"Den er fin nok" 
 
 Inceptionsdokument
 -	Aktørliste og brugsmønsterliste
