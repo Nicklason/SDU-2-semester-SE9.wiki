@@ -118,9 +118,9 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
 
 **Tidspunkt**: 14:15-15:00
 
-**Ordstyrer**: ...
+**Ordstyrer**: Kasper
 
-**Referant**: ...
+**Referant**: Benjamin
 
 **Dagsorden**:
 
