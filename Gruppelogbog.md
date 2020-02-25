@@ -130,9 +130,30 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
   * Problemtræ
   * Inceptionsdokument
 
-**Tilstede**: ...
+**Fraværende**: Magnus
 
-**Referat**: ...
+**Referat**:
+ 
+Der blev snakket om:
+Virksomhedsmøde d. 21. 
+Spørgsmål til d. 3. marts
+-	Spørgsmål skal afleveres torsdag formiddag d. 27. i prioriteret rækkefølge. 
+o	Herunder findes de 3 vigtigste spørgsmål, som stilles til mødet
+o	Og en repræsentant
+o	Hjælper os med at få udarbejdet vores inceptionsdokument
+-	Ved første møde stilles der overordnede spørgsmål, hvor der stilles specifikke spørgsmål ude fra vores egne krav.
+Problemtræ
+-	Godkendt 
+Inceptionsdokument
+-	Aktørliste og brugsmønsterliste
+o	Skal udarbejdes ude fra projektforslaget og ikke hele TV2’s case (TBC)
+Gruppekontrakt:
+-	Fremmøde til undervisningen:
+o	Det er essentielt at møde til tiden og møde op til undervisningen. 
+o	Hvis man ikke kan møde op til møder eller undervisning skal man selv komme up to date
+-	Opretning af fælles kalender til møder og arbejde osv.
+o	Før der bliver tilføjet til kalenderen, skal det godkendes af gruppen 
+
 
 **Læs**:
 
