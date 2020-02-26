@@ -172,3 +172,19 @@ o	Før der bliver tilføjet til kalenderen, skal det godkendes af gruppen
 
 * [Inceptionsdokumentet](https://docs.google.com/document/d/1A7H1VMMJSNTTaluXa2OFavxlZd0U4-aKeSejxp0_9XI/edit?usp=sharing)
 * [Spørgsmål til virksomhedsmøde](https://docs.google.com/document/d/1uUtQfmbveT1tVkEv3xJpK1vwMl5MOhzrkHtZ6Q0fgGU/edit?usp=sharing)
+
+# Uge 9
+
+## Tirsdag - Gruppearbejde
+
+**Sted**: Software studiezone
+
+**Tidspunkt**: 10:00-12:30
+
+**Referant**: Benjamin
+
+**Fraværende**: ingen
+
+**Referat**:
+ 
+Forretningsanalyse til aflevering søndag d. 1 marts er blevet arbejdet på. Den er snart færdig. mangler gennemlæsning og rettelser. 
