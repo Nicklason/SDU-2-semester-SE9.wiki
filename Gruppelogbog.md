@@ -195,7 +195,7 @@ Forretningsanalyse til aflevering søndag d. 1 marts er blevet arbejdet på. Den
 
 **Sted**: Software studiezone
 
-**Tidspunkt**: 10:00-11:00
+**Tidspunkt**: 10:00-12:00
 
 **Referant**: Kasper
 
