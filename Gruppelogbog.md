@@ -188,3 +188,21 @@ o	Før der bliver tilføjet til kalenderen, skal det godkendes af gruppen
 **Referat**:
  
 Forretningsanalyse til aflevering søndag d. 1 marts er blevet arbejdet på. Den er snart færdig. mangler gennemlæsning og rettelser. 
+
+# Uge 9
+
+## Fredag - Gruppearbejde
+
+**Sted**: Software studiezone
+
+**Tidspunkt**: 10:00-11:00
+
+**Referant**: Kasper
+
+**Fraværende**: Sebastian (Sygdom), Magnus
+
+**Referat**:
+ 
+Forretningsanalysen er blevet finpudset og gjort klar til aflevering. Der er blevet lavet nogle rettelser og tilføjet lidt ekstra som vi har lært fra undervisningen idag.
+
+Til sidst har vi afleveret opgaven.
