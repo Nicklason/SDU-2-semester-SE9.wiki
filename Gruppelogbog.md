@@ -206,3 +206,23 @@ Forretningsanalyse til aflevering søndag d. 1 marts er blevet arbejdet på. Den
 Forretningsanalysen er blevet finpudset og gjort klar til aflevering. Der er blevet lavet nogle rettelser og tilføjet lidt ekstra som vi har lært fra undervisningen idag.
 
 Til sidst har vi afleveret opgaven.
+
+# Uge 10
+
+## Tirsdag - Virksomhedsmøde
+
+**Sted**: U46
+
+**Tidspunkt**: 14:15-16:00
+
+**Referant**: Nicklas
+
+**Forberedelse**:
+
+* Ingen forberedelse ud over de spørgsmål vi har lavet til mødet som blev sendt til Ahmad.
+
+**Tilstede**: Alle
+
+**Referat**: Alle vores spørgsmål er blevet besvaret, og de andre grupper havde også gode spørgsmål. I gruppen har vi skrevet noter til mødet og de noter vil blive brugt på at forbedre vores brugsmønstre og på prioritering af krav.
+
+Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minimum for systemet som han kaldte MVP (minimum viable product), det vil blive brugt til inceptionsdokumentet hvor vi vil prioriterer det som er minimum for at systemet kan bruges. Han kom også ind på scrum som de også brugere i TV2, hvor at minimum kravene kan deles op i iterationer, hvor man på en effektiv måde kan komme frem til et produkt som fungere.
