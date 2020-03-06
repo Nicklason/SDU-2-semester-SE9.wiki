@@ -233,7 +233,7 @@ Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minim
 
 **Sted**: Software studiezone
 
-**Tidspunkt**: 8:00-
+**Tidspunkt**: 8:00-12:00
 
 **Referent**: Benjamin
 
@@ -241,7 +241,7 @@ Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minim
 
 **Referat**: 
 
-Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravspecifikationen er blevet opdateret efter interviewet med TV2. Vi er startet på et Gantt-diagram. 
+Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravspecifikationen er blevet opdateret efter interviewet med TV2. Vi er startet på et Gantt-diagram. Vi har fået lavet en prioteringsliste over de opdaterede krav, så vi ved hvad vores MVP skal indeholde og senere det færdige program.
 
 
 
@@ -260,6 +260,10 @@ Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravsp
 **Forberedelse**:
 
 **Dagsorden**:
+
+*Til vejleder:*
+
+Skal have svar på vores spørgsmål fra sidste gruppemøde, angående gruppekontrakten, mødetider, hvad gør man hvis man vil splitte en gruppe op mm. Vejleder skal også kunne svare på om aktøre/brugsmønstre skal skrives ind i listerne hvis ikke de arbejdet med i projektet.
 
 **Fraværende**: 
 
