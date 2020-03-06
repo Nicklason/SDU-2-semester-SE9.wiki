@@ -226,3 +226,33 @@ Til sidst har vi afleveret opgaven.
 **Referat**: Alle vores spørgsmål er blevet besvaret, og de andre grupper havde også gode spørgsmål. I gruppen har vi skrevet noter til mødet og de noter vil blive brugt på at forbedre vores brugsmønstre og på prioritering af krav.
 
 Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minimum for systemet som han kaldte MVP (minimum viable product), det vil blive brugt til inceptionsdokumentet hvor vi vil prioriterer det som er minimum for at systemet kan bruges. Han kom også ind på scrum som de også brugere i TV2, hvor at minimum kravene kan deles op i iterationer, hvor man på en effektiv måde kan komme frem til et produkt som fungere.
+
+# Uge 11
+
+## Fredag - Gruppearbejde
+
+**Sted**: Software studiezone
+
+**Tidspunkt**: 8:00-
+
+**Referant**: Benjamin
+
+**Fraværende**: Magnus 
+
+**Referat**: 
+
+# Uge 11
+
+## Fredag - Vejledermøde
+
+**Sted**: Ø20-603c-2
+
+**Tidspunkt**: 14:15-15:00
+
+**Referant**: 
+
+**Fraværende**: 
+
+**Referat**: 
+
+
