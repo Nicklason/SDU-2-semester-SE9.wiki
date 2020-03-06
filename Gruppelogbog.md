@@ -235,7 +235,7 @@ Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minim
 
 **Tidspunkt**: 8:00-
 
-**Referant**: Benjamin
+**Referant**: 
 
 **Fraværende**: Magnus 
 
@@ -249,7 +249,13 @@ Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minim
 
 **Tidspunkt**: 14:15-15:00
 
+**Ordstyrer**: 
+
 **Referant**: 
+
+**Forberedelse**:
+
+**Dagsorden**:
 
 **Fraværende**: 
 
