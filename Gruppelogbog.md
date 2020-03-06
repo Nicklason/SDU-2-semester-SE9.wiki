@@ -72,7 +72,7 @@
 
 **Ordstyrer**: Nicklas
 
-**Referant**: Sebastian
+**Referent**: Sebastian
 
 **Forberedelse**:
 
@@ -98,7 +98,7 @@
 
 **Tidspunkt**: mødt 12:30-15:00 
 
-**Referant**: Kasper
+**Referent**: Kasper
 
 **Fraværende**: Benjamin
 
@@ -120,7 +120,7 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
 
 **Ordstyrer**: Kasper
 
-**Referant**: Benjamin
+**Referent**: Benjamin
 
 **Dagsorden**:
 
@@ -181,7 +181,7 @@ o	Før der bliver tilføjet til kalenderen, skal det godkendes af gruppen
 
 **Tidspunkt**: 10:00-12:30
 
-**Referant**: Benjamin
+**Referent**: Benjamin
 
 **Fraværende**: ingen
 
@@ -197,7 +197,7 @@ Forretningsanalyse til aflevering søndag d. 1 marts er blevet arbejdet på. Den
 
 **Tidspunkt**: 10:00-12:15
 
-**Referant**: Kasper
+**Referent**: Kasper
 
 **Fraværende**: Sebastian (Sygdom), Magnus
 
@@ -215,7 +215,7 @@ Til sidst har vi afleveret opgaven.
 
 **Tidspunkt**: 14:15-16:00
 
-**Referant**: Nicklas
+**Referent**: Nicklas
 
 **Forberedelse**:
 
@@ -235,11 +235,15 @@ Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minim
 
 **Tidspunkt**: 8:00-
 
-**Referant**: 
+**Referent**: Benjamin
 
 **Fraværende**: Magnus 
 
 **Referat**: 
+
+Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravspecifikationen er blevet opdateret efter interviewet med TV2. Vi er startet på et Gantt-diagram. 
+
+
 
 # Uge 11
 
@@ -251,7 +255,7 @@ Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minim
 
 **Ordstyrer**: 
 
-**Referant**: 
+**Referent**: 
 
 **Forberedelse**:
 
