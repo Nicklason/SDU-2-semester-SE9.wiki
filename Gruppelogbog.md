@@ -289,6 +289,7 @@ Skal have svar på vores spørgsmål fra sidste gruppemøde, angående gruppekon
 
 - Teksten til vores udvælgelser mm. skal udpensles mere. Det skal være mere tydeligt hvad vi har gjort og hvorfor.
 
-- 
+- Supplerende krav:
+Vi skal være nøjagtige om at tilføje de rigtige krav her, som TV2 har sat. F.eks. at systemet skal kunne tilgås døgnet rundt. Måske også benytte FURPS+?
 
 
