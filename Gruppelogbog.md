@@ -285,6 +285,10 @@ Skal have svar på vores spørgsmål fra sidste gruppemøde, angående gruppekon
 
 - Mål og formål skal specifiseres
 
+- Der er blevet snakket om forståelsen for checklisten for inceptionsdokumentet. Hvorfor har vi valgt de essentielle brugsmønstre? Argumenter for dette.
+
+- Teksten til vores udvælgelser mm. skal udpensles mere. Det skal være mere tydeligt hvad vi har gjort og hvorfor.
+
 - 
 
 
