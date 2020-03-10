@@ -247,26 +247,44 @@ Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravsp
 
 # Uge 11
 
-## Fredag - Vejledermøde
+## Tirsdag - Vejledermøde
 
 **Sted**: Ø20-603c-2
 
 **Tidspunkt**: 14:15-15:00 (mødt 10:00)
 
-**Ordstyrer**: 
+**Ordstyrer**: Sebastian / nicklas / Kasper
 
-**Referent**: 
+**Referent**: Kasper
 
 **Forberedelse**:
 
 **Dagsorden**:
 
+Gennemgå vores spørgsmål fra sidst.
+
+Få et checkup om vi er up to date.
+
 *Til vejleder:*
 
 Skal have svar på vores spørgsmål fra sidste gruppemøde, angående gruppekontrakten, mødetider, hvad gør man hvis man vil splitte en gruppe op mm. Vejleder skal også kunne svare på om aktøre/brugsmønstre skal skrives ind i listerne hvis ikke de arbejdet med i projektet.
 
-**Fraværende**: 
+**Fraværende**: Mathias
 
 **Referat**: 
+
+- Fået svar på aktørene og brugsmønstrene. Alle skal være med i inceptionsfase dokumentet selvom det er ude for vores scope.
+
+- Man kan sende en ansøgning om at splitte gruppen op, efter processen mellem vejleder og Lone når de har haft fat i personen.
+
+- Projektet arebjdet er en obligatorisk aktivitet (eller skal ses på det som det) 
+
+- Mange af svarene på vores spørgsmål kan findes på QandA på BB
+
+- Der skal laves en længere beskrivelse af hver af de detaljerede brugsmønstre
+
+- Mål og formål skal specifiseres
+
+- 
 
 
