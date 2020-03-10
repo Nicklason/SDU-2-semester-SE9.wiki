@@ -253,7 +253,7 @@ Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravsp
 
 **Tidspunkt**: 14:15-15:00 (mødt 10:00)
 
-**Ordstyrer**: Sebastian / nicklas / Kasper
+**Ordstyrer**: Nicklas / Kasper
 
 **Referent**: Kasper
 
