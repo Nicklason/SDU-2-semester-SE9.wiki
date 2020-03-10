@@ -251,7 +251,7 @@ Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravsp
 
 **Sted**: Ø20-603c-2
 
-**Tidspunkt**: 14:15-15:00
+**Tidspunkt**: 14:15-15:00 (mødt 10:00)
 
 **Ordstyrer**: 
 
