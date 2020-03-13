@@ -1,5 +1,27 @@
 # Uge 11
 
+## Fredag - Gruppearbejde (Online)
+
+**Sted**: Discord
+
+**Tidspunkt**: 12:30-?
+
+**Referent**: Kasper
+
+**Forberedelse**:
+
+**Dagsorden**:
+
+Lave inceptionsdokumentet færdigt, med de rettelser fra mødet i tirsdags.
+
+
+**Fraværende**: Ingen
+
+**Referat**: 
+
+
+# Uge 11
+
 ## Tirsdag - Vejledermøde
 
 **Sted**: Ø20-603c-2
