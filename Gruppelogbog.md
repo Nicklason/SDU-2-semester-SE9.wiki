@@ -1,3 +1,120 @@
+# Uge 10
+
+## Tirsdag - Virksomhedsmøde
+
+**Sted**: U46
+
+**Tidspunkt**: 14:15-16:00
+
+**Referent**: Nicklas
+
+**Forberedelse**:
+
+* Ingen forberedelse ud over de spørgsmål vi har lavet til mødet som blev sendt til Ahmad.
+
+**Tilstede**: Alle
+
+**Referat**: Alle vores spørgsmål er blevet besvaret, og de andre grupper havde også gode spørgsmål. I gruppen har vi skrevet noter til mødet og de noter vil blive brugt på at forbedre vores brugsmønstre og på prioritering af krav.
+
+Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minimum for systemet som han kaldte MVP (minimum viable product), det vil blive brugt til inceptionsdokumentet hvor vi vil prioriterer det som er minimum for at systemet kan bruges. Han kom også ind på scrum som de også brugere i TV2, hvor at minimum kravene kan deles op i iterationer, hvor man på en effektiv måde kan komme frem til et produkt som fungere.
+
+# Uge 9
+
+## Tirsdag - Gruppearbejde
+
+**Sted**: Software studiezone
+
+**Tidspunkt**: 10:00-12:30
+
+**Referent**: Benjamin
+
+**Fraværende**: ingen
+
+**Referat**:
+ 
+Forretningsanalyse til aflevering søndag d. 1 marts er blevet arbejdet på. Den er snart færdig. mangler gennemlæsning og rettelser. 
+
+# Uge 9
+
+## Fredag - Gruppearbejde
+
+**Sted**: Software studiezone
+
+**Tidspunkt**: 10:00-12:15
+
+**Referent**: Kasper
+
+**Fraværende**: Sebastian (Sygdom), Magnus
+
+**Referat**:
+ 
+Forretningsanalysen er blevet finpudset og gjort klar til aflevering. Der er blevet lavet nogle rettelser og tilføjet lidt ekstra som vi har lært fra undervisningen idag.
+
+Til sidst har vi afleveret opgaven.
+
+# Uge 9
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Ø20-603c-2
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**: Kasper
+
+**Referent**: Benjamin
+
+**Dagsorden**:
+
+* Snakke om hvad vi har lavet siden sidst
+  * Møde med TV2 i OL
+  * Spørgsmål til virksomhedsmøde
+  * Problemtræ
+  * Inceptionsdokument
+
+**Fraværende**: Magnus
+
+**Referat**:
+ 
+Der blev snakket om:
+Virksomhedsmøde d. 21. 
+Spørgsmål til d. 3. marts
+-	Spørgsmål skal afleveres torsdag formiddag d. 27. i prioriteret rækkefølge. 
+
+o	Herunder findes de 3 vigtigste spørgsmål, som stilles til mødet
+
+o	Og en repræsentant
+
+o	Hjælper os med at få udarbejdet vores inceptionsdokument
+
+-	Ved første møde stilles der overordnede spørgsmål, hvor der stilles specifikke spørgsmål ude fra vores egne krav.
+
+Problemtræ
+-	"Den er fin nok" 
+
+Inceptionsdokument
+-	Aktørliste og brugsmønsterliste
+
+o	Skal udarbejdes ude fra projektforslaget og ikke hele TV2’s case (TBC)
+
+Gruppekontrakt:
+
+-	Fremmøde til undervisningen:
+
+o	Det er essentielt at møde til tiden og møde op til undervisningen. 
+
+o	Hvis man ikke kan møde op til møder eller undervisning skal man selv komme up to date
+
+-	Opretning af fælles kalender til møder og arbejde osv.
+
+o	Før der bliver tilføjet til kalenderen, skal det godkendes af gruppen 
+
+
+**Læs**:
+
+* [Inceptionsdokumentet](https://docs.google.com/document/d/1A7H1VMMJSNTTaluXa2OFavxlZd0U4-aKeSejxp0_9XI/edit?usp=sharing)
+* [Spørgsmål til virksomhedsmøde](https://docs.google.com/document/d/1uUtQfmbveT1tVkEv3xJpK1vwMl5MOhzrkHtZ6Q0fgGU/edit?usp=sharing)
+
 # Uge 8
 
 ## Fredag - Arbejdsmøde
@@ -116,122 +233,11 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
 
 
 
-# Uge 9
-
-## Tirsdag - Vejledermøde
-
-**Sted**: Ø20-603c-2
-
-**Tidspunkt**: 14:15-15:00
-
-**Ordstyrer**: Kasper
-
-**Referent**: Benjamin
-
-**Dagsorden**:
-
-* Snakke om hvad vi har lavet siden sidst
-  * Møde med TV2 i OL
-  * Spørgsmål til virksomhedsmøde
-  * Problemtræ
-  * Inceptionsdokument
-
-**Fraværende**: Magnus
-
-**Referat**:
- 
-Der blev snakket om:
-Virksomhedsmøde d. 21. 
-Spørgsmål til d. 3. marts
--	Spørgsmål skal afleveres torsdag formiddag d. 27. i prioriteret rækkefølge. 
-
-o	Herunder findes de 3 vigtigste spørgsmål, som stilles til mødet
-
-o	Og en repræsentant
-
-o	Hjælper os med at få udarbejdet vores inceptionsdokument
-
--	Ved første møde stilles der overordnede spørgsmål, hvor der stilles specifikke spørgsmål ude fra vores egne krav.
-
-Problemtræ
--	"Den er fin nok" 
-
-Inceptionsdokument
--	Aktørliste og brugsmønsterliste
-
-o	Skal udarbejdes ude fra projektforslaget og ikke hele TV2’s case (TBC)
-
-Gruppekontrakt:
-
--	Fremmøde til undervisningen:
-
-o	Det er essentielt at møde til tiden og møde op til undervisningen. 
-
-o	Hvis man ikke kan møde op til møder eller undervisning skal man selv komme up to date
-
--	Opretning af fælles kalender til møder og arbejde osv.
-
-o	Før der bliver tilføjet til kalenderen, skal det godkendes af gruppen 
 
 
-**Læs**:
 
-* [Inceptionsdokumentet](https://docs.google.com/document/d/1A7H1VMMJSNTTaluXa2OFavxlZd0U4-aKeSejxp0_9XI/edit?usp=sharing)
-* [Spørgsmål til virksomhedsmøde](https://docs.google.com/document/d/1uUtQfmbveT1tVkEv3xJpK1vwMl5MOhzrkHtZ6Q0fgGU/edit?usp=sharing)
 
-# Uge 9
 
-## Tirsdag - Gruppearbejde
-
-**Sted**: Software studiezone
-
-**Tidspunkt**: 10:00-12:30
-
-**Referent**: Benjamin
-
-**Fraværende**: ingen
-
-**Referat**:
- 
-Forretningsanalyse til aflevering søndag d. 1 marts er blevet arbejdet på. Den er snart færdig. mangler gennemlæsning og rettelser. 
-
-# Uge 9
-
-## Fredag - Gruppearbejde
-
-**Sted**: Software studiezone
-
-**Tidspunkt**: 10:00-12:15
-
-**Referent**: Kasper
-
-**Fraværende**: Sebastian (Sygdom), Magnus
-
-**Referat**:
- 
-Forretningsanalysen er blevet finpudset og gjort klar til aflevering. Der er blevet lavet nogle rettelser og tilføjet lidt ekstra som vi har lært fra undervisningen idag.
-
-Til sidst har vi afleveret opgaven.
-
-# Uge 10
-
-## Tirsdag - Virksomhedsmøde
-
-**Sted**: U46
-
-**Tidspunkt**: 14:15-16:00
-
-**Referent**: Nicklas
-
-**Forberedelse**:
-
-* Ingen forberedelse ud over de spørgsmål vi har lavet til mødet som blev sendt til Ahmad.
-
-**Tilstede**: Alle
-
-**Referat**: Alle vores spørgsmål er blevet besvaret, og de andre grupper havde også gode spørgsmål. I gruppen har vi skrevet noter til mødet og de noter vil blive brugt på at forbedre vores brugsmønstre og på prioritering af krav.
-
-Morten fra TV2 kom ind på succeskriterierne for systemet, og hvad der var minimum for systemet som han kaldte MVP (minimum viable product), det vil blive brugt til inceptionsdokumentet hvor vi vil prioriterer det som er minimum for at systemet kan bruges. Han kom også ind på scrum som de også brugere i TV2, hvor at minimum kravene kan deles op i iterationer, hvor man på en effektiv måde kan komme frem til et produkt som fungere.
 
 # Uge 10
 
