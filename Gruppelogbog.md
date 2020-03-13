@@ -1,3 +1,67 @@
+# Uge 11
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Ø20-603c-2
+
+**Tidspunkt**: 14:15-15:00 (mødt 10:00)
+
+**Ordstyrer**: Nicklas / Kasper
+
+**Referent**: Kasper
+
+**Forberedelse**:
+
+**Dagsorden**:
+
+Gennemgå vores spørgsmål fra sidst.
+
+Få et checkup om vi er up to date.
+
+*Til vejleder:*
+
+Skal have svar på vores spørgsmål fra sidste gruppemøde, angående gruppekontrakten, mødetider, hvad gør man hvis man vil splitte en gruppe op mm. Vejleder skal også kunne svare på om aktøre/brugsmønstre skal skrives ind i listerne hvis ikke de arbejdet med i projektet.
+
+**Fraværende**: Mathias
+
+**Referat**: 
+
+- Fået svar på aktørene og brugsmønstrene. Alle skal være med i inceptionsfase dokumentet selvom det er ude for vores scope.
+
+- Man kan sende en ansøgning om at splitte gruppen op, efter processen mellem vejleder og Lone når de har haft fat i personen.
+
+- Projektet arebjdet er en obligatorisk aktivitet (eller skal ses på det som det) 
+
+- Mange af svarene på vores spørgsmål kan findes på QandA på BB
+
+- Der skal laves en længere beskrivelse af hver af de detaljerede brugsmønstre
+
+- Mål og formål skal specifiseres
+
+- Der er blevet snakket om forståelsen for checklisten for inceptionsdokumentet. Hvorfor har vi valgt de essentielle brugsmønstre? Argumenter for dette.
+
+- Teksten til vores udvælgelser mm. skal udpensles mere. Det skal være mere tydeligt hvad vi har gjort og hvorfor.
+
+- Supplerende krav:
+Vi skal være nøjagtige om at tilføje de rigtige krav her, som TV2 har sat. F.eks. at systemet skal kunne tilgås døgnet rundt. Måske også benytte FURPS+?
+
+# Uge 10
+
+## Fredag - Gruppearbejde
+
+**Sted**: Software studiezone
+
+**Tidspunkt**: 8:00-12:00
+
+**Referent**: Benjamin
+
+**Fraværende**: Magnus 
+
+**Referat**: 
+
+Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravspecifikationen er blevet opdateret efter interviewet med TV2. Vi er startet på et Gantt-diagram. Vi har fået lavet en prioteringsliste over de opdaterede krav, så vi ved hvad vores MVP skal indeholde og senere det færdige program.
+
+
 # Uge 10
 
 ## Tirsdag - Virksomhedsmøde
@@ -239,69 +303,9 @@ Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsan
 
 
 
-# Uge 10
-
-## Fredag - Gruppearbejde
-
-**Sted**: Software studiezone
-
-**Tidspunkt**: 8:00-12:00
-
-**Referent**: Benjamin
-
-**Fraværende**: Magnus 
-
-**Referat**: 
-
-Der blev arbejdet videre på inceptionsdokumentet. Vi følger tidsplanen. Kravspecifikationen er blevet opdateret efter interviewet med TV2. Vi er startet på et Gantt-diagram. Vi har fået lavet en prioteringsliste over de opdaterede krav, så vi ved hvad vores MVP skal indeholde og senere det færdige program.
 
 
 
-# Uge 11
 
-## Tirsdag - Vejledermøde
-
-**Sted**: Ø20-603c-2
-
-**Tidspunkt**: 14:15-15:00 (mødt 10:00)
-
-**Ordstyrer**: Nicklas / Kasper
-
-**Referent**: Kasper
-
-**Forberedelse**:
-
-**Dagsorden**:
-
-Gennemgå vores spørgsmål fra sidst.
-
-Få et checkup om vi er up to date.
-
-*Til vejleder:*
-
-Skal have svar på vores spørgsmål fra sidste gruppemøde, angående gruppekontrakten, mødetider, hvad gør man hvis man vil splitte en gruppe op mm. Vejleder skal også kunne svare på om aktøre/brugsmønstre skal skrives ind i listerne hvis ikke de arbejdet med i projektet.
-
-**Fraværende**: Mathias
-
-**Referat**: 
-
-- Fået svar på aktørene og brugsmønstrene. Alle skal være med i inceptionsfase dokumentet selvom det er ude for vores scope.
-
-- Man kan sende en ansøgning om at splitte gruppen op, efter processen mellem vejleder og Lone når de har haft fat i personen.
-
-- Projektet arebjdet er en obligatorisk aktivitet (eller skal ses på det som det) 
-
-- Mange af svarene på vores spørgsmål kan findes på QandA på BB
-
-- Der skal laves en længere beskrivelse af hver af de detaljerede brugsmønstre
-
-- Mål og formål skal specifiseres
-
-- Der er blevet snakket om forståelsen for checklisten for inceptionsdokumentet. Hvorfor har vi valgt de essentielle brugsmønstre? Argumenter for dette.
-
-- Teksten til vores udvælgelser mm. skal udpensles mere. Det skal være mere tydeligt hvad vi har gjort og hvorfor.
-
-- Supplerende krav:
-Vi skal være nøjagtige om at tilføje de rigtige krav her, som TV2 har sat. F.eks. at systemet skal kunne tilgås døgnet rundt. Måske også benytte FURPS+?
 
 
