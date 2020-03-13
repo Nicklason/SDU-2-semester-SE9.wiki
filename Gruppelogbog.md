@@ -4,7 +4,7 @@
 
 **Sted**: Discord
 
-**Tidspunkt**: 12:30-?
+**Tidspunkt**: 12:30-16:00
 
 **Referent**: Kasper
 
@@ -19,7 +19,7 @@ Lave inceptionsdokumentet færdigt, med de rettelser fra mødet i tirsdags.
 **Referat**: 
 
 Inceptionsdokumentet er så godt som færdigt. De afsnit som Ahmed mente der skulle mere kød på, har vi rettet og tilføjet så det lever op til hans forventninger.
-Det er blevet afleveret så vi kan få feedback på tirsdag i næste uge. 
+Detkan afleveres når Sebastian har indsat sin underskrift. Derefter kan vi få feedback på tirsdag i næste uge. 
 
 
 # Uge 11
