@@ -1,4 +1,77 @@
+# Uge 8
+
+## Fredag - Arbejdsmøde
+
+**Sted**: Ø27-507-2a
+
+**Tidspunkt**: mødt 12:30-15:00 
+
+**Referent**: Kasper
+
+**Fraværende**: Benjamin
+
+**Fraværende fra interviewet**: Benjamin, Sebastian, Magnus, Mathias
+
+**Forberedelse**: Interview med Morten fra TV2
+
+**Referat**:
+Rettet noter igennem fra interviewet, så det står mere struktureret.
+Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsanalyse senere
+
+# Uge 8
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Ø20-603c-2
+
+**Tidspunkt**: mødt 10:00-15:00 (vejledermøde 14:15-15:00)
+
+**Ordstyrer**: Nicklas
+
+**Referent**: Sebastian
+
+**Forberedelse**:
+
+* Sende udkast til problemformulering til vejleder
+
+**Dagsorden**:
+
+* Gennemgå hvad vi har lavet siden sidst
+* Snakke om gruppekontrakt og vejlederkontrakt og om der eventuelt skal være nogle ændringer
+* Snakke om inceptionsdokument
+  * Vores forslag til problemformulering
+  * Projektafgrænsning
+  * Krav
+
+**Referat**:
+ Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven. Samt opbygning af diagrammer til at kunne påbegynde kravspecifikationer. Samtale omkring projektforslag, mangler og tidsplans opbygning. Dertil kommer samtale vedrørende problemformulering og at det er vigtigt vi sætter egne ord på og opstiller problemstilling med det samlede problem opstillet i casen og bruger et problem ud fra dette og en løsning. Gennemgang af inceptionfasen.
+
 # Uge 7
+
+## Torsdag - Projektarbejde
+
+**Sted**: Ø28-508b-2
+
+**Tidspunkt**: 10:00-14:00
+
+**Referant**: Kasper
+
+**Forberedelse**:
+
+* Læs casen igennem og find ud af eventuelle emner som vi skal arbejde med.
+
+**Referat**:
+
+* Lavet tabel over belbin teamroller og fundet team roller
+* Lavet projektforslage:
+  * Vi laver et management system. Vi skal lave et system hvor man kan læse, tilføje, redigere, og slette producenter for programmer, deres programmer, og hvem der er involveret i programmerne.
+  * Eksporter data (f.eks. XML, CSV eller JSON formateret)
+  * Access control (system administrator, producenter skal kunne ændre i egne programmer)
+* Forslag til problemformulering:
+  * Hvordan kan vi et krediteringssystem med hjælp af en CRUD som skal erstatte kredits som er vist efter programmerne, og samtidigt vise alle kredits?
+  * Hvordan kan TV2 sørge for at alle credit kan blivet set uden for visningtiden og derved spare 30 sekunder af sendetiden, og derved sørge for at alles arbejde kan blive repræsenteret og i sidste ende spare TV2 penge?
+  * Hvordan kan TV2 øge deres reklameindtægt ved udvikling af et nyt krediteringssystem, der reducerer mængden af tid brugt på kreditering med 30 sekunder teknisk set?
+  * Hvilke ændringer til TV2’s nuværende krediteringssystem, gør det muligt at repræsentere alle medvirkende i en specifik udsendelse samt give producenten adgang til at ændre i krediteringen?
 
 ## Tirsdag - Vejledermøde
 
@@ -36,79 +109,12 @@
 
 **Referat**: Vi har snakket med vejlederen om projektet, gruppekontrakt, vejlederkontrakt, og forventningerne. Gruppekontrakt, vejlederkontrakt og projektforslag skal færdiggøres og sendes til vejlederen i denne uge så den kan godkendes.
 
-## Torsdag - Projektarbejde
-
-**Sted**: Ø28-508b-2
-
-**Tidspunkt**: 10:00-14:00
-
-**Referant**: Kasper
-
-**Forberedelse**:
-
-* Læs casen igennem og find ud af eventuelle emner som vi skal arbejde med.
-
-**Referat**:
-
-* Lavet tabel over belbin teamroller og fundet team roller
-* Lavet projektforslage:
-  * Vi laver et management system. Vi skal lave et system hvor man kan læse, tilføje, redigere, og slette producenter for programmer, deres programmer, og hvem der er involveret i programmerne.
-  * Eksporter data (f.eks. XML, CSV eller JSON formateret)
-  * Access control (system administrator, producenter skal kunne ændre i egne programmer)
-* Forslag til problemformulering:
-  * Hvordan kan vi et krediteringssystem med hjælp af en CRUD som skal erstatte kredits som er vist efter programmerne, og samtidigt vise alle kredits?
-  * Hvordan kan TV2 sørge for at alle credit kan blivet set uden for visningtiden og derved spare 30 sekunder af sendetiden, og derved sørge for at alles arbejde kan blive repræsenteret og i sidste ende spare TV2 penge?
-  * Hvordan kan TV2 øge deres reklameindtægt ved udvikling af et nyt krediteringssystem, der reducerer mængden af tid brugt på kreditering med 30 sekunder teknisk set?
-  * Hvilke ændringer til TV2’s nuværende krediteringssystem, gør det muligt at repræsentere alle medvirkende i en specifik udsendelse samt give producenten adgang til at ændre i krediteringen?
 
 
-# Uge 8
 
-## Tirsdag - Vejledermøde
+ 
 
-**Sted**: Ø20-603c-2
 
-**Tidspunkt**: mødt 10:00-15:00 (vejledermøde 14:15-15:00)
-
-**Ordstyrer**: Nicklas
-
-**Referent**: Sebastian
-
-**Forberedelse**:
-
-* Sende udkast til problemformulering til vejleder
-
-**Dagsorden**:
-
-* Gennemgå hvad vi har lavet siden sidst
-* Snakke om gruppekontrakt og vejlederkontrakt og om der eventuelt skal være nogle ændringer
-* Snakke om inceptionsdokument
-  * Vores forslag til problemformulering
-  * Projektafgrænsning
-  * Krav
-
-**Referat**:
- Gennemgang af ønskede programspecifikation og forståelse af hvordan vi vil løse opgaven. Samt opbygning af diagrammer til at kunne påbegynde kravspecifikationer. Samtale omkring projektforslag, mangler og tidsplans opbygning. Dertil kommer samtale vedrørende problemformulering og at det er vigtigt vi sætter egne ord på og opstiller problemstilling med det samlede problem opstillet i casen og bruger et problem ud fra dette og en løsning. Gennemgang af inceptionfasen. 
-
-# Uge 8
-
-## Fredag - Arbejdsmøde
-
-**Sted**: Ø27-507-2a
-
-**Tidspunkt**: mødt 12:30-15:00 
-
-**Referent**: Kasper
-
-**Fraværende**: Benjamin
-
-**Fraværende fra interviewet**: Benjamin, Sebastian, Magnus, Mathias
-
-**Forberedelse**: Interview med Morten fra TV2
-
-**Referat**:
-Rettet noter igennem fra interviewet, så det står mere struktureret.
-Der er blevet arbejdet med det, så vi kan bruge pointerne i vores forretningsanalyse senere
 
 # Uge 9
 
