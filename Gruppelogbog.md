@@ -1,3 +1,23 @@
+# Uge 12
+
+## Tirsdag - Gruppearbejde (Online)
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:00-15:30
+
+**Referent**: Nicklas
+
+**Dagsorden**:
+
+Gennemgå reviews af inceptionsdokument.
+
+**Fraværende**: Benjamin og Kasper
+
+**Referat**:
+
+Benjamin og Kasper skulle lave inceptionsdokument og havde fået en besked meget sent om at skrive den, så de lavede den mens vi andre gennemgik de reviews vi havde fået og skrev ned de ting vi skulle ændre.
+
 # Uge 11
 
 ## Fredag - Gruppearbejde (Online)
