@@ -1,5 +1,21 @@
 # Uge 12
 
+## Onsdag - Gruppearbejde (Online)
+
+**Sted**: Discord
+
+**Tidspunkt**: 13:00-14:30
+
+**Referent**: Benjamin
+
+**Fraværende**: Ingen
+
+**Referat**:
+
+Gruppen rettede inceptionsdokumentet ude fra de reviews de har modtaget fra de andre grupper. Inceptionsdokumentet er afleveret.
+
+# Uge 12
+
 ## Tirsdag - Gruppearbejde (Online)
 
 **Sted**: Discord
