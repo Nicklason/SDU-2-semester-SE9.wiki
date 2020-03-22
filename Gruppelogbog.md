@@ -1,3 +1,27 @@
+# Uge 11
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**:
+
+**Referent**:
+
+**Forberedelse**:
+
+**Dagsorden**:
+
+* Start på elaborationsfasen
+* Gennemgå [opgaver](https://docs.google.com/document/d/19bw3iOMcfhskI6jL-qoqRvDD7o3ELXO9PvZeo6p3QcY/edit#heading=h.fi4wnda9cfc2)
+  * Gennemgå [powerpoint](https://www.mountaingoatsoftware.com/agile/scrum/resources/a-reusable-scrum-presentation)
+
+**Fraværende**:
+
+**Referat**: 
+
 # Uge 12
 
 ## Onsdag - Gruppearbejde (Online)
