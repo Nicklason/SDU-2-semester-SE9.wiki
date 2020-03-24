@@ -6,9 +6,9 @@
 
 **Tidspunkt**: 14:15-15:00
 
-**Ordstyrer**:
+**Ordstyrer**: Magnus
 
-**Referent**:
+**Referent**: Benjamin
 
 **Forberedelse**:
 
