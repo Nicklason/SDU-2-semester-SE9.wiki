@@ -26,7 +26,7 @@ Inceptionsdokument:
 *	Karakter næste tirsdag
 *	Lav sideskift, så det står pænt.
 *	Indledning
---	Fortæl hvad en forkortelse står for, før den bruges. (F.eks. OL)
+*	Fortæl hvad en forkortelse står for, før den bruges. (F.eks. OL)
   *	Mangler baggrunden for projektet (krediteringssystem). Hvad er kreditering?
   *	Brug danske ord, når muligt.
 	Forretningsanalyse
