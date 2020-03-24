@@ -23,12 +23,12 @@
 **Referat**: 
 
 Inceptionsdokument:
--	Karakter næste tirsdag
--	Lav sideskift, så det står pænt.
--	Indledning
- *	Fortæl hvad en forkortelse står for, før den bruges. (F.eks. OL)
- *	Mangler baggrunden for projektet (krediteringssystem). Hvad er kreditering?
- *	Brug danske ord, når muligt.
+*	Karakter næste tirsdag
+*	Lav sideskift, så det står pænt.
+*	Indledning
+  *	Fortæl hvad en forkortelse står for, før den bruges. (F.eks. OL)
+  *	Mangler baggrunden for projektet (krediteringssystem). Hvad er kreditering?
+  *	Brug danske ord, når muligt.
 -	Forretningsanalyse
  *	Mangler begrundelse for valg af krav. Der kunne også refereres tilbage til den senere ved kravanalysen.
 -	Faglig vidensgrundlag
