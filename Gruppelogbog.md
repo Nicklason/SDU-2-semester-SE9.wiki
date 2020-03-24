@@ -83,6 +83,14 @@ Gennemgang af Scrum:
  *	Der er en forventet kurve for tidsplanen og en aktuel, så man kan se hvor godt teamet følger med
 	En opgave må max vare 16 timer, ellers skal den deles op.
 
+**Til næste gang**:
+
+Læs https://docs.google.com/document/d/19bw3iOMcfhskI6jL-qoqRvDD7o3ELXO9PvZeo6p3QcY/edit
+
+Kig på powerpoint https://www.mountaingoatsoftware.com/agile/scrum/resources/a-reusable-scrum-presentation
+
+Læs http://agilemanifesto.org/iso/dk/manifesto.html
+
 
 # Uge 12
 
