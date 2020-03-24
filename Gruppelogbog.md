@@ -60,9 +60,10 @@ Inceptionsdokument:
 Gennemgang af Scrum:
 	Brugt af selvorganiserede teams.
 	Læs op på: Agile Manifesto 
-	Product backlog
 
+	Product backlog
  *	Alle de opgaver der skal laves i projektet
+
 	Sprint backlog
  *	Opgaver i det gældende sprint
  *	I løbet af et sprint bliver der
