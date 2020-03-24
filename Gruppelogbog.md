@@ -23,52 +23,52 @@
 **Referat**: 
 
 Inceptionsdokument:
-*	Karakter næste tirsdag
-*	Lav sideskift, så det står pænt.
-*	Indledning
+	Karakter næste tirsdag
+	Lav sideskift, så det står pænt.
+	Indledning
   *	Fortæl hvad en forkortelse står for, før den bruges. (F.eks. OL)
   *	Mangler baggrunden for projektet (krediteringssystem). Hvad er kreditering?
   *	Brug danske ord, når muligt.
--	Forretningsanalyse
+	Forretningsanalyse
  *	Mangler begrundelse for valg af krav. Der kunne også refereres tilbage til den senere ved kravanalysen.
--	Faglig vidensgrundlag
+	Faglig vidensgrundlag
  *	Forklaring af UP.
  *	Værktøjer som JavaFX, behøver ikke at stå her. Tekniske ting skal ikke med i dokumentet.
--	Overordnet kravspecifikation
+	Overordnet kravspecifikation
  *	Lidt beskrivelse af hvad afsnittet skal handle om.
  *	Begrundelse af aktører.
  *	TV2 må gerne gemme e-mail, telefon, adresse osv. Producenterne står indhentning af samtykke. 
  *	Beskriv hvad domænemodellen er. ”Gruppen har ikke fået undervisning i…” undgå dette.
  *	Brugsmønsterliste: ekstra kolonne med de krav brugsmønsteret dækker over. 
--	Projektafgrænsning
+	Projektafgrænsning
  *	REST API skal forklares før det nævnes her. Skulle skrives i baggrund for projektet.
--	Kritiske risici
+	Kritiske risici
  *	Der skulle stå noget i forhold de identificerede krav. F.eks. mangel af information.
--	Prioritering
+	Prioritering
  *	Tilføje producenter bør også være et ”must have”. Log in bør også være et ”must have”.
--	Konklusion
+	Konklusion
  *	Mangler opsummering af resultater. 
 Gennemgang af Scrum:
--	Brugt af selvorganiserede teams.
--	Læs op på: Agile Manifesto 
--	Product backlog
+	Brugt af selvorganiserede teams.
+	Læs op på: Agile Manifesto 
+	Product backlog
  *	Alle de opgaver der skal laves i projektet
--	Sprint backlog
+	Sprint backlog
  *	Opgaver i det gældende sprint
  *	I løbet af et sprint bliver der
    *	Designet,
    *	Testet og
    *	Kodet
--	Roller
+	Roller
  *	Product owner: TV2
  *	Scrum Master: gruppen bør skriftes om denne rolle
    *	Teamleder: Sørger for arbejdsro, fjerner hindringer og sørger for at teamet fungerer
  *	Team
    *	Arbejder
--	Burndown charts
+	Burndown charts
  *	Bruges til at se hvordan sprintet går
  *	Der er en forventet kurve for tidsplanen og en aktuel, så man kan se hvor godt teamet følger med
--	En opgave må max vare 16 timer, ellers skal den deles op.
+	En opgave må max vare 16 timer, ellers skal den deles op.
 
 
 # Uge 12
