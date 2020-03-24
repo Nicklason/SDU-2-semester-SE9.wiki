@@ -26,48 +26,48 @@ Inceptionsdokument:
 -	Karakter næste tirsdag
 -	Lav sideskift, så det står pænt.
 -	Indledning
-*	Fortæl hvad en forkortelse står for, før den bruges. (F.eks. OL)
-*	Mangler baggrunden for projektet (krediteringssystem). Hvad er kreditering?
-o	Brug danske ord, når muligt.
+ *	Fortæl hvad en forkortelse står for, før den bruges. (F.eks. OL)
+ *	Mangler baggrunden for projektet (krediteringssystem). Hvad er kreditering?
+ *	Brug danske ord, når muligt.
 -	Forretningsanalyse
-o	Mangler begrundelse for valg af krav. Der kunne også refereres tilbage til den senere ved kravanalysen.
+ *	Mangler begrundelse for valg af krav. Der kunne også refereres tilbage til den senere ved kravanalysen.
 -	Faglig vidensgrundlag
-o	Forklaring af UP.
-o	Værktøjer som JavaFX, behøver ikke at stå her. Tekniske ting skal ikke med i dokumentet.
+ *	Forklaring af UP.
+ *	Værktøjer som JavaFX, behøver ikke at stå her. Tekniske ting skal ikke med i dokumentet.
 -	Overordnet kravspecifikation
-o	Lidt beskrivelse af hvad afsnittet skal handle om.
-o	Begrundelse af aktører.
-o	TV2 må gerne gemme e-mail, telefon, adresse osv. Producenterne står indhentning af samtykke. 
-o	Beskriv hvad domænemodellen er. ”Gruppen har ikke fået undervisning i…” undgå dette.
-o	Brugsmønsterliste: ekstra kolonne med de krav brugsmønsteret dækker over. 
+ *	Lidt beskrivelse af hvad afsnittet skal handle om.
+ *	Begrundelse af aktører.
+ *	TV2 må gerne gemme e-mail, telefon, adresse osv. Producenterne står indhentning af samtykke. 
+ *	Beskriv hvad domænemodellen er. ”Gruppen har ikke fået undervisning i…” undgå dette.
+ *	Brugsmønsterliste: ekstra kolonne med de krav brugsmønsteret dækker over. 
 -	Projektafgrænsning
-o	REST API skal forklares før det nævnes her. Skulle skrives i baggrund for projektet.
+ *	REST API skal forklares før det nævnes her. Skulle skrives i baggrund for projektet.
 -	Kritiske risici
-o	Der skulle stå noget i forhold de identificerede krav. F.eks. mangel af information.
+ *	Der skulle stå noget i forhold de identificerede krav. F.eks. mangel af information.
 -	Prioritering
-o	Tilføje producenter bør også være et ”must have”. Log in bør også være et ”must have”.
+ *	Tilføje producenter bør også være et ”must have”. Log in bør også være et ”must have”.
 -	Konklusion
-o	Mangler opsummering af resultater. 
+ *	Mangler opsummering af resultater. 
 Gennemgang af Scrum:
 -	Brugt af selvorganiserede teams.
 -	Læs op på: Agile Manifesto 
 -	Product backlog
-o	Alle de opgaver der skal laves i projektet
+ *	Alle de opgaver der skal laves i projektet
 -	Sprint backlog
-o	Opgaver i det gældende sprint
-o	I løbet af et sprint bliver der
-	Designet,
-	Testet og
-	Kodet
+ *	Opgaver i det gældende sprint
+ *	I løbet af et sprint bliver der
+   *	Designet,
+   *	Testet og
+   *	Kodet
 -	Roller
-o	Product owner: TV2
-o	Scrum Master: gruppen bør skriftes om denne rolle
-	Teamleder: Sørger for arbejdsro, fjerner hindringer og sørger for at teamet fungerer
-o	Team
-	Arbejder
+ *	Product owner: TV2
+ *	Scrum Master: gruppen bør skriftes om denne rolle
+   *	Teamleder: Sørger for arbejdsro, fjerner hindringer og sørger for at teamet fungerer
+ *	Team
+   *	Arbejder
 -	Burndown charts
-o	Bruges til at se hvordan sprintet går
-o	Der er en forventet kurve for tidsplanen og en aktuel, så man kan se hvor godt teamet følger med
+ *	Bruges til at se hvordan sprintet går
+ *	Der er en forventet kurve for tidsplanen og en aktuel, så man kan se hvor godt teamet følger med
 -	En opgave må max vare 16 timer, ellers skal den deles op.
 
 
