@@ -4,7 +4,7 @@
 
 **Sted**: Discord
 
-**Tidspunkt**: 12-?
+**Tidspunkt**: 12-14
 
 **Ordstyrer**: 
 
