@@ -1,5 +1,28 @@
 # Uge 13
 
+## Torsdag - Projektarbejde
+
+**Sted**: Discord
+
+**Tidspunkt**: 12-?
+
+**Ordstyrer**: 
+
+**Referent**: Kasper
+
+**Forberedelse**:
+
+**Dagsorden**:
+
+**referat**:
+Der er blevet lavet en detaljeret beskrivelse af alle kravene for Inceptionsfasen. De er blevet lagt i en seperat mappe hvor de er let tilgængelige.
+Der er tilføjet et enkelt brugsmønster mere "B20". Prioriteringen er en "C".
+
+
+
+
+# Uge 13
+
 ## Tirsdag - Vejledermøde
 
 **Sted**: Discord
