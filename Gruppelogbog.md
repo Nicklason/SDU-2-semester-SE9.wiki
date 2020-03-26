@@ -14,7 +14,7 @@
 
 **Dagsorden**:
 
-**referat**:
+**Referat**:
 Der er blevet lavet en detaljeret beskrivelse af alle kravene for Inceptionsfasen. De er blevet lagt i en seperat mappe hvor de er let tilgængelige.
 Der er tilføjet et enkelt brugsmønster mere "B20". Prioriteringen er en "C".
 
