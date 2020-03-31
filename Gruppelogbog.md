@@ -21,6 +21,32 @@
 
 **Referat**:
 
+Mathias kommer ikke til at være særligt meget med og har problemer, men han kommer tilbage igen senere
+
+Vi skal skrive ned hver gang hvad man hver især har lavet
+
+Husk at bruge scrum og dokumenter hvad der bliver lavet til hvert scrum møde og iteration
+
+Huske at skrive dagsorden for hvert møde ellers bliver der ikke noget møde
+
+Lav product backlog (brugsmønstre i product backlog)
+
+1. Starter et sprint ved at laver planlægningsmøde
+2. Tager opgaver fra toppen af backlog (øverst er vigtigst)
+3. Laver sprint på 2 uger hvor der er x antal timer tilgængeligt (vi er 5  og bruger vi minimum to dage om ugen, hver dag bruger vi minimum to timer, helst 4 timer om dagen, det giver 40 til 80 timer per sprint)
+4. Finder ud af hvor lang tid det vil tage
+5. Når sprint er færdigt laver man sprint review og retrospect (review af f.eks. arbejdet og retrospect om hvad der gik godt og hvad der gik mindre godt, evaluering, så man til næste sprint er bedre og mere effektive)
+
+Skriv ned hvordan vi vil bruge scrum (kan bruges i rapporten), løbende dokumentation af scrum (dokumentation af review møder og retrospect møder), behøves ikke at dokumenterer daily scrum møde da vi har gruppelogbogen
+
+Lav opgave 6 https://docs.google.com/document/d/19bw3iOMcfhskI6jL-qoqRvDD7o3ELXO9PvZeo6p3QcY/edit#
+
+Del iterationerne ud i sprint (1-2 sprint hvis det passer)
+
+Handlingsplan for iteration #1 og send på mail til Ahmad en dag i denne uge
+
+Skriv på mail hvis vi ønsker flere møder
+
 # Uge 13
 
 ## Torsdag - Projektarbejde
