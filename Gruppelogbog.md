@@ -1,3 +1,26 @@
+# Uge 14
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**: 
+
+**Referent**: Nicklas
+
+**Forberedelse**:
+
+**Dagsorden**:
+
+* Snak om Mathias
+* Karakter på inceptionsdokument
+
+**Fraværende**: Mathias
+
+**Referat**:
+
 # Uge 13
 
 ## Torsdag - Projektarbejde
@@ -17,9 +40,6 @@
 **Referat**:
 Der er blevet lavet en detaljeret beskrivelse af alle kravene for Inceptionsfasen. De er blevet lagt i en seperat mappe hvor de er let tilgængelige.
 Der er tilføjet et enkelt brugsmønster mere "B20". Prioriteringen er en "C".
-
-
-
 
 # Uge 13
 
