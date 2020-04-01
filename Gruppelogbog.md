@@ -1,10 +1,10 @@
 # Uge 14
 
-## Onsdag - Vejledermøde
+## Onsdag - Onlinemøde omkring SCRUM og fremtidig arbejdsgang
 
 **Sted**: Discord
 
-**Tidspunkt**: 14:00-?
+**Tidspunkt**: 14:00-15:00
 
 **Ordstyrer**: 
 
@@ -16,12 +16,13 @@
  * Snakke om brugen af scrum og få lavet spreadsheetet færdigt så vi har en plan.
  * Man skal dokumentere i et dokument hver gang man har lavet noget på projektet.
 
-
 **Fraværende**: Mathias
 
 **Referat**:
  * Der er blevet informeret om brugen af SCRUM
  * Der er blevet lavet en plan over den første sprint, tidsmæssigt og hvad der skal arbejdes på. (Lagt ind i et et SCRUM spreadsheet)
+ * Aftale omkring møder - Vi holder opdateringsmøder på de dage vi arbejder (Der er ikke noget fast tidspunkt, det skal aftales men der forventes at man kan holde møde imellem 8-16, inden for normal arbejdstider - Normalt kl 10:00)
+ * Fredag mødes vi til det første opdateringsmøde kl 10:00 
 
 
 # Uge 14
