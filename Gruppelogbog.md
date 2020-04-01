@@ -1,10 +1,36 @@
 # Uge 14
 
+## Onsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:00-?
+
+**Ordstyrer**: 
+
+**Referent**: Kasper
+
+**Forberedelse**:
+
+**Dagsorden**:
+ * Snakke om brugen af scrum og få lavet spreadsheetet færdigt så vi har en plan.
+ * Man skal dokumentere i et dokument hver gang man har lavet noget på projektet.
+
+
+**Fraværende**: Mathias
+
+**Referat**:
+ * Der er blevet informeret om brugen af SCRUM
+ * Der er blevet lavet en plan over den første sprint, tidsmæssigt og hvad der skal arbejdes på. (Lagt ind i et et SCRUM spreadsheet)
+
+
+# Uge 14
+
 ## Tirsdag - Vejledermøde
 
 **Sted**: Discord
 
-**Tidspunkt**: 14:15-15:00
+**Tidspunkt**: 14:15-17:00
 
 **Ordstyrer**: 
 
