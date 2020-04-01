@@ -6,7 +6,7 @@
 
 **Tidspunkt**: 14:00-15:00
 
-**Ordstyrer**: 
+**Ordstyrer**: Nicklas
 
 **Referent**: Kasper
 
