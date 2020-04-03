@@ -1,10 +1,10 @@
 # Uge 14
 
-## Fredag - Onlinemøde -Arbejde på analysemodeller
+## Fredag - Onlinemøde - Arbejde på analysemodeller
 
 **Sted**: Discord
 
-**Tidspunkt**: 10:00-15:00
+**Tidspunkt**: 10:00-14:40
 
 **Ordstyrer**: 
 
@@ -21,6 +21,7 @@
  * Der er blevet lavet et dokument inde i SCRUM mappen - analysemodeller
  * Der er blevet lavet sekvensdiagrammer
  * Der er blevet lavet kandialiste ud fra en verb / noun analyse
+ * Scrumplanen er blevet opdateret så det tid vi brugte i dag er skrevet ind
 
 
 # Uge 14
