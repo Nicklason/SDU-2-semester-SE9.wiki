@@ -1,5 +1,30 @@
 # Uge 14
 
+## Fredag - Onlinemøde -Arbejde på analysemodeller
+
+**Sted**: Discord
+
+**Tidspunkt**: 10:00-15:00
+
+**Ordstyrer**: 
+
+**Referent**: Kasper
+
+**Forberedelse**:
+
+**Dagsorden**:
+ * Se på SCRUM planen om hvad der skal laves - Det er analysemodeller
+
+**Fraværende**: Mathias (og Benjamin - sygdom - gik efter 1:30 time)
+
+**Referat**:
+ * Der er blevet lavet et dokument inde i SCRUM mappen - analysemodeller
+ * Der er blevet lavet sekvensdiagrammer
+ * Der er blevet lavet kandialiste ud fra en verb / noun analyse
+
+
+# Uge 14
+
 ## Onsdag - Onlinemøde omkring SCRUM og fremtidig arbejdsgang
 
 **Sted**: Discord
