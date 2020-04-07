@@ -1,3 +1,27 @@
+# Uge 15
+
+## Tirsdag - Onlinemøde - Arbejde på designmodeller
+
+**Sted**: Discord
+
+**Tidspunkt**: 10:00-14:40
+
+**Ordstyrer**: 
+
+**Referent**: Kasper
+
+**Forberedelse**:
+
+**Dagsorden**:
+ * Der skal laves et designklassediagram
+
+**Fraværende**: Mathias, Nicklas
+
+**Referat**:
+ * Der er blevet lavet et designklassediagram over systemet
+ * SCRUM planen er blevet ændret - Mandag den 13. er rykket til onsdag den 15.
+
+
 # Uge 14
 
 ## Fredag - Onlinemøde - Arbejde på analysemodeller
