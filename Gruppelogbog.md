@@ -4,7 +4,7 @@
 
 **Sted**: Discord
 
-**Tidspunkt**: 10:00-14:40
+**Tidspunkt**: 10:00-12:00
 
 **Ordstyrer**: 
 
@@ -20,6 +20,7 @@
 **Referat**:
  * Der er blevet lavet et designklassediagram over systemet
  * SCRUM planen er blevet ændret - Mandag den 13. er rykket til onsdag den 15.
+ * Arbejdstiden er skrevet ind i første sprint
 
 
 # Uge 14
