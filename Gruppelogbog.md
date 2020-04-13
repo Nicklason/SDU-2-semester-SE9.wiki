@@ -1,3 +1,26 @@
+# Uge 16
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:15-15:15
+
+**Ordstyrer**: 
+
+**Referent**: 
+
+**Forberedelse**:
+
+**Dagsorden**:
+ * Svar på spørgsmål omkring rapporten / projektafleveringen 
+ * Brugen af SCRUM
+
+**Fraværende**: 
+
+**Referat**:
+ * 
+
 # Uge 15
 
 ## Tirsdag - Onlinemøde - Arbejde på designmodeller
