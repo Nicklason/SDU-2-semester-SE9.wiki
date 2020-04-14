@@ -28,7 +28,14 @@
  * Interfacet funktion skal udskfites når databasen kommer indover
  * Der skal laves rene interfaces som bruger CRUD metoder for hver domæneklasse. 
  * En klasse der kan skrive OG læse fra/til filen, som de andre interfaces kan benytte sig af
- * 
+
+- en release backlog for hver sprint
+- en product backlog for hele projektet
+- feature backlog behøves ikke
+- product backlog må gerne indeholde tider ligesom for hver sprint
+- skriv mere specifikt om hvordan vi vil bruge scrum, og om hvordan vi allerede har brugt det
+- en persistens klasse til hvert domæne
+- en klasse som alle persistensklasserne bruger som kan læse og skrive til en fil
 
 # Uge 15
 
