@@ -8,7 +8,7 @@
 
 **Ordstyrer**: 
 
-**Referent**: 
+**Referent**: Kasper
 
 **Forberedelse**:
 
@@ -16,9 +16,18 @@
  * Svar på spørgsmål omkring rapporten / projektafleveringen 
  * Brugen af SCRUM
 
-**Fraværende**: 
+**Fraværende**: Sebastian, Mathias
 
 **Referat**:
+ * Skrive tidsestimering ind i product backlog
+ * Feature backlog er ikke nødvendig, skal slettes
+ * Scrum: Der mangler at blive beskrevet præcist hvordan vi vil bruge det. Det gælder bl.a. hvordan vi bruger rollerne og hvordan rollerne er fordelt. TV2 er product owner, vi skal have valgt en scrum master.
+ * Scrum: Kan beskrive virksomhedsmødernes indflydelse på projektforløbet.
+ * Hvordan vi har abrejdet sammen på koden: Delt klasserne ud, Niklas har lavet persistenslaget (Under arbejde)
+ * Alternativ måde at kode sammen på: Udstille et interface som andre kan bruge.
+ * Interfacet funktion skal udskfites når databasen kommer indover
+ * Der skal laves rene interfaces som bruger CRUD metoder for hver domæneklasse. 
+ * En klasse der kan skrive OG læse fra/til filen, som de andre interfaces kan benytte sig af
  * 
 
 # Uge 15
