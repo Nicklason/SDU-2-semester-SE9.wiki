@@ -22,6 +22,28 @@
 
 # Uge 16
 
+## Torsdag - Onlinemøde 
+
+**Sted**: Discord
+
+**Tidspunkt**: 12:30-16:30
+
+**Ordstyrer**: 
+
+**Referent**: Benjamin
+
+**Forberedelse**:
+
+**Dagsorden**:
+ *  Arbejde videre på CLI i 1. sprint.
+
+**Fraværende**: Mathias
+
+**Referat**:
+ * Gruppen har tilføjet kommandoer til CLI-versionen af krediteringssystemet. Klassen ManagementSystem blev implementeret med metoder som tilføjelse af producer, programmer, personer, credits og eksport af credits. 
+
+# Uge 16
+
 ## Tirsdag - Vejledermøde
 
 **Sted**: Discord
