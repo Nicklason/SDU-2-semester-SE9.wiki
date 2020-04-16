@@ -13,7 +13,7 @@
 **Forberedelse**:
 
 **Dagsorden**:
- *  Færdiggør 1. sprint
+ *  Færdiggørelse af 1. sprint
 
 **Fraværende**: Mathias
 
