@@ -1,5 +1,27 @@
 # Uge 16
 
+## Torsdag - Onlinemøde 
+
+**Sted**: Discord
+
+**Tidspunkt**: 10:00-15:00
+
+**Ordstyrer**: 
+
+**Referent**: Benjamin
+
+**Forberedelse**:
+
+**Dagsorden**:
+ *  Færdiggør 1. sprint
+
+**Fraværende**: Mathias
+
+**Referat**:
+ * Gruppen fik færdiggjort 1. sprint. Dette medfører tilføjet access control og videreudvikling af designmodellen.
+
+# Uge 16
+
 ## Tirsdag - Vejledermøde
 
 **Sted**: Discord
