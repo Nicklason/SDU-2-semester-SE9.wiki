@@ -1,3 +1,26 @@
+# Uge 17
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**: 
+
+**Referent**: 
+
+**Forberedelse**:
+
+**Dagsorden**:
+ * Aflevering af første iteration (format, krav, formalia mm.)
+ * Vise hvad vi har lige nu (programmet) - Feedback 
+
+**Fraværende**: Mathias
+
+**Referat**:
+ * (Skrives imens)
+
 # Uge 16
 
 ## Torsdag - Onlinemøde 
