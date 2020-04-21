@@ -8,7 +8,20 @@
 
 **Ordstyrer**: 
 
-**Referent**: 
+**Referent**:
+
+ahmad har 1 time til at lave review af udkast til rapport,
+skriv når vi afleverer hvad vi gerne vil have han skal kigge på
+
+læg sekvensdiagrammer ned i bilag og skriv om kun de vigtigste sekvensdiagrammer
+
+hvis ahmad skulle kigge på koden så ville han kigge på tredeling og om klasser deler ansvar
+
+send mail til fisayo om hvor meget designet fylder / hvor meget fokus der er på det
+
+ændre navn på Persistence til FilePersistenceHelper, navngiv den det det er
+
+aflever midnat fredag, vedlæg kode og rapport og skriv til ahmad hvad kan skal kigge på når han laver review af rapport
 
 **Forberedelse**:
 
