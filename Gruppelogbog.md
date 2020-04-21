@@ -8,7 +8,7 @@
 
 **Ordstyrer**: 
 
-**Referent**:
+**Referent**: Nicklas
 
 ahmad har 1 time til at lave review af udkast til rapport,
 skriv når vi afleverer hvad vi gerne vil have han skal kigge på
