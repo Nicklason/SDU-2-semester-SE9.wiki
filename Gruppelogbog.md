@@ -10,6 +10,16 @@
 
 **Referent**: Nicklas
 
+**Forberedelse**:
+
+**Dagsorden**:
+ * Aflevering af første iteration (format, krav, formalia mm.)
+ * Vise hvad vi har lige nu (programmet) - Feedback 
+
+**Fraværende**: Mathias
+
+**Referat**:
+
 ahmad har 1 time til at lave review af udkast til rapport,
 skriv når vi afleverer hvad vi gerne vil have han skal kigge på
 
@@ -22,17 +32,6 @@ send mail til fisayo om hvor meget designet fylder / hvor meget fokus der er på
 ændre navn på Persistence til FilePersistenceHelper, navngiv den det det er
 
 aflever midnat fredag, vedlæg kode og rapport og skriv til ahmad hvad kan skal kigge på når han laver review af rapport
-
-**Forberedelse**:
-
-**Dagsorden**:
- * Aflevering af første iteration (format, krav, formalia mm.)
- * Vise hvad vi har lige nu (programmet) - Feedback 
-
-**Fraværende**: Mathias
-
-**Referat**:
- * (Skrives imens)
 
 # Uge 16
 
