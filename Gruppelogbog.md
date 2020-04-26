@@ -1,3 +1,24 @@
+# Uge 18
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**:
+
+**Referent**:
+
+**Forberedelse**:
+
+**Dagsorden**:
+ * Feedback på rapport
+
+**Fraværende**:
+
+**Referat**:
+
 # Uge 17
 
 ## Tirsdag - Vejledermøde
