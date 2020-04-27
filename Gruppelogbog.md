@@ -14,6 +14,7 @@
 
 **Dagsorden**:
  * Feedback på rapport
+ * Skal vi bruge PostgresSQl eller mongoDB som vores database?
 
 **Fraværende**:
 
