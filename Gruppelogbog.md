@@ -15,6 +15,7 @@
 **Dagsorden**:
  * Feedback på rapport
  * Valg af database. PostgresSQL eller MongoDB?
+ * Hvornår skal 2. iteration være færdig? Vi tror det er 15/5 i forhold til projekt planen.
 
 **Fraværende**:
 
