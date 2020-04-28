@@ -6,9 +6,9 @@
 
 **Tidspunkt**: 14:15-15:00
 
-**Ordstyrer**:
+**Ordstyrer**:Nicklas
 
-**Referent**:
+**Referent**: Kasper
 
 **Forberedelse**:
 
@@ -17,9 +17,39 @@
  * Valg af database. PostgresSQL eller MongoDB?
  * Hvornår skal 2. iteration være færdig? Vi tror det er 15/5 i forhold til projekt planen.
 
-**Fraværende**:
+**Fraværende**: Ingen
 
 **Referat**:
+Rapportfeedback::
+Læsevejledning: Beskriv hvordan man bruger figure og bilag / billeder
+
+Forkortelser inden vi introducere dem (igen)
+
+Tage rapportkravene og skrive det ned punkt for punkt. Tage det meget bogstavligt.
+
+Scrum: 
+Dagligt scrum handler om at man "tager temparaturen" / høre om hbordan det går med de enkelte medlemmer
+Man holder styr på tiden med burndown tracks - der hvor vi skriver tiden ned.
+I starten af scrum skal vi beskrive hvordan vi har brugt det - om vi har brugt scrum buts, ceromonier, det daglige scrum.
+
+
+Planlægning:
+Skrive backlog, tidsregistrering og alt der har med planlægningen at gøre. Det skal vises.
+Gerne billeder der viser det med tekst til.
+
+Generelt korrekturlæsning: Mange stavefejl og sætningsopbygnigner der roder rundt.
+
+Implementeringsdelen skal også skrives ind. Skriv om både første implementering hvor vi skriver til filer og anden del hvor det handler om databasen.
+
+Tages noget direkte fra inceptionsdokumentet skal der refereres til det.
+
+Databasevalg::
+Vi skal bruge PostGresSQL database - pga sql koden der skal afleveres.
+(MongoDB er nosql - derfor kan vi ikke bruge den)
+
+Afslutningen af 2. iteration::
+Deadline - Ingen krav om vi skal aflevere men man ser gerne det er færdigt i uge 20 så man har 2 uger til at skrive rapport.
+Ingen mellemaflevering fra nu og til projektaflevering.
 
 # Uge 17
 
