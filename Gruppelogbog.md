@@ -39,7 +39,7 @@ Gerne billeder der viser det med tekst til.
 
 Generelt korrekturlæsning: Mange stavefejl og sætningsopbygnigner der roder rundt.
 
-Implementeringsdelen skal også skrives ind. Skriv om både første implementering hvor vi skriver til filer og anden del hvor det handler om databasen.
+Implementeringsdelen skal også skrives ind. Skriv om både første implementering hvor vi skriver til filer og anden del hvor det handler om databasen. Gerne klip et stykke kode ud og forklar det.
 
 Tages noget direkte fra inceptionsdokumentet skal der refereres til det.
 
