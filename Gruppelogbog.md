@@ -1,3 +1,25 @@
+# Uge 20
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**: Benjamin
+
+**Referent**: Nicklas
+
+**Forberedelse**:
+
+**Dagsorden**:
+ * Snakke om hvad der vil fungerer bedst, klassediagram eller pakkediagram?
+ * Vi har forskellige pakker, "presentation", "persistence" og "domain". Der er f.eks. en klasse i præsentationslaget som har direkte adgang til persistenslaget. Er det forkert, eller ok brug af lagdeling? Vi har ikke rigtigt noget "business layer", så på den måde mener vi at det er den rigtige måde vi har gjort det på.
+
+**Fraværende**: Ingen
+
+**Referat**:
+
 # Uge 18
 
 ## Tirsdag - Vejledermøde
