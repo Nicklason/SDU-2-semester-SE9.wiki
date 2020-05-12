@@ -20,6 +20,16 @@
 
 **Referat**:
 
+design klassediagram har ikke kontrollere, kun domaine objekter med alle metoder og attributter
+
+pakkediagram er komponenter og viser kommunikation mellem dem (kan have kontrollere med)
+
+der kan senere komme forretningslogik, så derfor er det vigtigt at have lagdeling
+
+da projektet ikke har nogen tests lige nu, så hvis man skulle tilføje tests, så ville man fokusere på de mest vitale dele / komplekse dele af koden med og tilføje flere over tid
+
+demo af program næste gang
+
 # Uge 18
 
 ## Tirsdag - Vejledermøde
