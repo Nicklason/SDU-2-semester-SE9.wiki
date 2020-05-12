@@ -17,7 +17,7 @@
  * Demo af program
  * Vis lagdeling af kode
  * Spørgsmål om hvordan man håndterer fejl i persistenslaget
-   * Da vi implementerede databasen så var vi nød til at ændre alle interfaces og hvor metoderne blev kaldt, fordi metoderne kunne smide SQLException. Hvis man på et tidspunkt beslutter sig for at bruge f.eks. MongoDB som har en anden type fejl, hvordan ville man så undgå at skulle omskrive den type fejl som kan smides?
+   * Da vi implementerede databasen så var vi nød til at ændre alle interfaces og hvor metoderne blev kaldt, fordi metoderne kunne smide SQLException. Hvis man på et tidspunkt beslutter sig for at bruge f.eks. MongoDB som har en anden type fejl, hvordan ville man så undgå at skulle omskrive den type fejl som kan smides? Se https://gyazo.com/c9d0cbfb3e0bc626fd060374a544b705.
 
 **Fraværende**: Ingen
 
