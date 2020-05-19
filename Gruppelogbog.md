@@ -37,7 +37,7 @@ Få persistenslaget til at returnerer interfaces som så kan castes til en klass
 
 Lav egen fejl som kastes af persistenslaget
 
-Send mail til Ahmad med rapporten som PDF, han vil kigge den igennem.
+Send mail i dag til Ahmad med rapporten som PDF, han vil kigge den igennem.
 
 Til næste uge skal vi lave en test eksamen, webcam skal være klart og det sker igennem zoom.
 
