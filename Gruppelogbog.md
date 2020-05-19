@@ -25,6 +25,22 @@
 
 **Referat**:
 
+Mangler at implementerer brugsmønster for at tilføje administrator konti
+
+Gem aldrig adgangskoder som tekst, brug f.eks. MD5 hash
+
+Fiks problem med at man kan tilføje personer
+
+Vis de sidste 10 programmer som er godkendt ved "Se kreditering" siden
+
+Få persistenslaget til at returnerer interfaces som så kan castes til en klasse fra domæne laget
+
+Lav egen fejl som kastes af persistenslaget
+
+Send mail til Ahmad med rapporten som PDF, han vil kigge den igennem.
+
+Til næste uge skal vi lave en test eksamen, webcam skal være klart og det sker igennem zoom.
+
 # Uge 20
 
 ## Tirsdag - Vejledermøde
