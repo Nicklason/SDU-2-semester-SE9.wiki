@@ -6,9 +6,9 @@
 
 **Tidspunkt**: 14:15-15:00
 
-**Ordstyrer**:
+**Ordstyrer**: Kasper
 
-**Referent**:
+**Referent**: Nicklas
 
 **Forberedelse**:
  * Se spørgsmålet i dagsordenen
