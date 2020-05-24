@@ -1,3 +1,26 @@
+# Uge 22
+
+## Tirsdag - Vejledermøde
+
+**Sted**: Discord
+
+**Tidspunkt**: 14:15-15:00
+
+**Ordstyrer**: 
+
+**Referent**: 
+
+**Forberedelse**:
+
+**Dagsorden**:
+
+- Testeksamen med Zoom
+- Respons på rapport
+
+**Fraværende**:
+
+**Referat**:
+
 # Uge 21
 
 ## Tirsdag - Vejledermøde
