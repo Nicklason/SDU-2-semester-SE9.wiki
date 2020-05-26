@@ -2,7 +2,7 @@
 
 ## Tirsdag - Vejledermøde
 
-**Sted**: Discord
+**Sted**: Discord / Zoom
 
 **Tidspunkt**: 14:15-15:00
 
