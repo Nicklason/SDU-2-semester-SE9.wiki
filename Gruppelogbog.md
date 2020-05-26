@@ -20,6 +20,13 @@
 **Fraværende**:
 
 **Referat**:
+Gerne flere illustrationer til afsnittetne f.eks. i unified process så kom med billeder der viser faserne og sådan.
+
+Det samme gælder for design - flere figure der illustrere det (f.eks. til lagdeling).
+
+Meget gerne flere diagrammer så der er noget mere visuelt at se på.
+
+Videoen: Samlet på zoom hvor vi optager det. Snakker hver især ca. lige meget hvor efter vi afleverer 1 samlet video.
 
 # Uge 21
 
