@@ -8,7 +8,7 @@
 
 **Ordstyrer**: 
 
-**Referent**: 
+**Referent**: Kasper
 
 **Forberedelse**:
 
@@ -17,7 +17,7 @@
 - Testeksamen med Zoom
 - Respons på rapport
 
-**Fraværende**:
+**Fraværende**: ingen
 
 **Referat**:
 Gerne flere illustrationer til afsnittetne f.eks. i unified process så kom med billeder der viser faserne og sådan.
