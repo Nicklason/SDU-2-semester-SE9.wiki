@@ -28,6 +28,10 @@ Meget gerne flere diagrammer så der er noget mere visuelt at se på.
 
 Videoen: Samlet på zoom hvor vi optager det. Snakker hver især ca. lige meget hvor efter vi afleverer 1 samlet video.
 
+eksamen 18/6 eftermiddag
+
+aflever video 11/6
+
 # Uge 21
 
 ## Tirsdag - Vejledermøde
